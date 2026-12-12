@@ -1,0 +1,10 @@
+{
+  "name": "brinquedoteca-one",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Agendamento da Brinquedoteca ONE Athletic (Netlify Functions + Netlify Blobs)",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
